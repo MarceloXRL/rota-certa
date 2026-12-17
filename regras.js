@@ -1,6 +1,6 @@
 /* =========================================================
    Assistente de Contratações — regras (Lei 14.133/2021)
-   Criado por Carlos Marcelo. © 2026 Carlos Marcelo. Todos os direitos reservados.
+   © 2026 Rota Certa. Todos os direitos reservados.
 
    ESTE É O ARQUIVO PARA ATUALIZAR TODO ANO.
    Os valores mudam por decreto (atualização pelo IPCA-E, art. 182).

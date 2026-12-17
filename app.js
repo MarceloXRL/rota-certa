@@ -1,10 +1,10 @@
 /* =========================================================
    Rota Certa — telas do Assistente de Contratações
-   Criado por Carlos Marcelo. © 2026 Carlos Marcelo. Todos os direitos reservados.
+   © 2026 Rota Certa. Todos os direitos reservados.
    ========================================================= */
 'use strict';
 
-const VERSAO_APP = '1.0.0';
+const VERSAO_APP = '1.0.1';
 /* Rodando como app da web do Google Apps Script (igual ao Portaria S4)? */
 const NO_GOOGLE = /(^|\.)googleusercontent\.com$/.test(location.hostname);
 const CHAVE_HIST = 'rotacerta.historico';

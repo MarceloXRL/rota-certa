@@ -1,6 +1,6 @@
 # Rota Certa — Assistente de Contratações
 
-**Prefeitura Municipal de Curitiba** · Criado por Carlos Marcelo · © 2026
+**Prefeitura Municipal de Curitiba** · © 2026
 
 O Rota Certa diz ao servidor **qual é a forma certa de contratar** pela Lei 14.133/2021: dispensa por valor, inexigibilidade, dispensa emergencial, pregão ou concorrência. Para cada caminho, ele mostra o passo a passo, os riscos, a fundamentação legal e uma **minuta da justificativa** pronta para o processo.
 

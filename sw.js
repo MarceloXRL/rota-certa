@@ -1,9 +1,9 @@
 /* Rota Certa — atualização automática e modo offline.
-   © 2026 Carlos Marcelo. Todos os direitos reservados.
+   © 2026 Rota Certa. Todos os direitos reservados.
 
    AO PUBLICAR UMA MUDANÇA: aumente a VERSAO abaixo (ex.: '1.0.1').
    Todos os aparelhos recebem a nova versão sozinhos, sem reinstalar. */
-const VERSAO = '1.0.0';
+const VERSAO = '1.0.1';
 const CACHE = 'rotacerta-' + VERSAO;
 const ARQUIVOS = ['./', 'index.html', 'styles.css', 'regras.js', 'app.js', 'manifest.webmanifest',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
